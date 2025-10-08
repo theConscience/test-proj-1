@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+  @import './tokens.css';
+}
+
+@layer utilities {
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-card-hover {
+    box-shadow: var(--shadow-card-hover);
+  }
+  .shadow-fav {
+    box-shadow: var(--shadow-fav);
+  }
+  .shadow-fav-hover {
+    box-shadow: var(--shadow-fav-hover);
+  }
+}
+
+/* @custom-variant dark (&:where(.dark, .dark *)); */
+
+/* @theme { */
+/*   /1* text *1/ */
+/*   --color-text-primary: var(--text-primary); */
+/*   --color-text-secondary: var(--text-secondary); */
+/*   --color-text-tertiary: var(--text-tertiary); */
+/*   --color-text-inverted: var(--text-inverted); */
+
+/*   /1* bg *1/ */
+/*   --color-bg-base: var(--bg-base); */
+/*   --color-bg-primary: var(--bg-primary); */
+/*   --color-bg-card: var(--bg-card); */
+/*   --color-bg-border: var(--bg-card-border); */
+
+/*   /1* state *1/ */
+/*   --color-state-accent: var(--accent); */
+/*   --color-state-accent_hover: var(--accent-hover); */
+/*   --color-state-control: var(--control); */
+/*   --color-state-control_hover: var(--control-hover); */
+
+/*   /1* радиусы/тени (используем как arbitrary tokens) *1/ */
+/*   --radius-sm: var(--radius-sm); */
+/*   --radius-md: var(--radius-md); */
+/*   --radius-lg: var(--radius-lg); */
+/*   --shadow-card: var(--shadow-card); */
+/* } */
